@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>معرض علاء للسيارات</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&family=Montserrat:wght@300;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+
+  <nav class="container navbar">
+
+    <div class="logo">
+      <i class="fa-solid fa-car-side"></i>
+      <span data-key="logo">معرض علاء للسيارات</span>
+    </div>
+
+    <div class="langs">
+      <button onclick="changeLang('ar')">العربية</button>
+      <button onclick="changeLang('ku')">کوردی</button>
+      <button onclick="changeLang('en')">English</button>
+    </div>
+
+  </nav>
+
+  <div class="hero-content container">
+
+    <h1 data-key="title">
+      أفضل السيارات بأفضل الأسعار
+    </h1>
+
+    <p data-key="desc">
+      سيارات جديدة ومستعملة بأسعار منافسة وجودة عالية.
+    </p>
+
+    <div class="buttons">
+
+      <a href="https://wa.me/9647807327901" class="btn">
+        <i class="fab fa-whatsapp"></i>
+        <span data-key="whatsapp">واتساب</span>
+      </a>
+
+      <a href="tel:+9647807327901" class="btn">
+        <i class="fa-solid fa-phone"></i>
+        <span data-key="call">اتصال</span>
+      </a>
+
+    </div>
+
+  </div>
+
+</header>
+
+<section class="container info">
+
+  <div class="box">
+    <h3 data-key="work">أوقات الدوام</h3>
+    <p data-key="workTime">
+      السبت - الخميس<br>
+      9:00 صباحاً - 8:00 مساءً
+    </p>
+  </div>
+
+  <div class="box">
+    <h3 data-key="holiday">العطل</h3>
+    <p data-key="holidayTime">
+      الجمعة والعطل الرسمية
+    </p>
+  </div>
+
+</section>
+
+<section class="container cars-section">
+
+  <h2 data-key="cars">السيارات المتوفرة</h2>
+
+  <div class="cars-grid">
+
+    <!-- سيارة 1 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=700">
+      <h3>Toyota Camry</h3>
+      <p>سيارة عائلية مريحة.</p>
+      <span>$28,000</span>
+    </div>
+
+    <!-- سيارة 2 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=700">
+      <h3>BMW X5</h3>
+      <p>سيارة فاخرة للرحلات.</p>
+      <span>$55,000</span>
+    </div>
+
+    <!-- سيارة 3 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=700">
+      <h3>Mercedes C300</h3>
+      <p>سيارة رجال أعمال.</p>
+      <span>$48,000</span>
+    </div>
+
+    <!-- سيارة 4 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=700">
+      <h3>Hyundai Tucson</h3>
+      <p>سيارة اقتصادية.</p>
+      <span>$30,000</span>
+    </div>
+
+    <!-- سيارة 5 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=700">
+      <h3>Kia Sportage</h3>
+      <p>مناسبة للعائلة.</p>
+      <span>$29,000</span>
+    </div>
+
+    <!-- سيارة 6 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?w=700">
+      <h3>Toyota Land Cruiser</h3>
+      <p>للطرق الوعرة والسفر.</p>
+      <span>$85,000</span>
+    </div>
+
+    <!-- سيارة 7 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=700">
+      <h3>Nissan Patrol</h3>
+      <p>قوية وفخمة.</p>
+      <span>$80,000</span>
+    </div>
+
+    <!-- سيارة 8 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1493238792000-8113da705763?w=700">
+      <h3>Ford Mustang</h3>
+      <p>سيارة رياضية.</p>
+      <span>$52,000</span>
+    </div>
+
+    <!-- سيارة 9 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1486496572940-2bb2341fdbdf?w=700">
+      <h3>Honda Accord</h3>
+      <p>اقتصادية ومريحة.</p>
+      <span>$32,000</span>
+    </div>
+    <!-- سيارة 10 -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=700">
+      <h3>Chevrolet Tahoe</h3>
+      <p>سيارة عائلية كبيرة.</p>
+      <span>$70,000</span>
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+
+  <div class="container">
+
+    <h3>معرض علاء للسيارات</h3>
+
+    <div class="social">
+
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+
+      <a href="#"><i class="fab fa-twitter"></i></a>
+
+      <a href="#"><i class="fab fa-instagram"></i></a>
+
+    </div>
+
+    <p>© 2026 All Rights Reserved</p>
+
+  </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

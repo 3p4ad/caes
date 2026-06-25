@@ -1,0 +1,422 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Cairo',sans-serif;
+    transition: all .3s ease;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f5f7fa;
+    color:#222;
+}
+
+.container{
+    width:100%;
+    max-width:1200px;
+    margin:auto;
+    padding:20px;
+}
+
+/* ===== Hero ===== */
+
+.hero{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(4,15,35,.82),
+    rgba(4,15,35,.82)),
+    url("https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1400")
+    center/cover;
+    color:white;
+    animation:bgZoom 15s infinite alternate;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    padding-top:20px;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo:hover{
+    transform:scale(1.05);
+}
+
+.logo i{
+    color:silver;
+    font-size:35px;
+    animation:carMove 3s infinite;
+}
+
+@keyframes carMove{
+    0%,100%{
+        transform:translateX(0);
+    }
+    50%{
+        transform:translateX(8px);
+    }
+}
+
+.logo i{
+    color:silver;
+    font-size:35px;
+}
+
+.langs{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.langs button{
+    border:none;
+    background:silver;
+    color:#05152c;
+    padding:10px 18px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+.langs button:hover{
+    background:#05152c;
+    color:white;
+    transform:translateY(-5px);
+}
+
+.langs button:hover{
+    transform:translateY(-3px);
+}
+
+/* ===== Hero Content ===== */
+
+.hero-content{
+    text-align:center;
+    padding-top:150px;
+}
+
+.hero-content h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:22px;
+    max-width:700px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.buttons{
+    margin-top:40px;
+}
+
+.btn{
+    display:inline-block;
+    background:silver;
+    color:#05152c;
+    text-decoration:none;
+    padding:15px 35px;
+    margin:10px;
+    border-radius:12px;
+    font-weight:bold;
+    position:relative;
+    overflow:hidden;
+}
+
+.btn:hover{
+    transform:translateY(-6px);
+    box-shadow:0 15px 30px rgba(0,0,0,.25);
+}
+
+.btn::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:100%;
+    height:100%;
+    background:rgba(255,255,255,.25);
+    transition:.5s;
+}
+
+.btn:hover::before{
+    left:100%;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+}
+
+.btn i{
+    margin-left:8px;
+}
+
+/* ===== Info ===== */
+
+.info{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+    margin-top:60px;
+    margin-bottom:60px;
+}
+
+.box{
+    background:white;
+    border-radius:20px;
+    padding:35px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.box h3{
+    color:#05152c;
+    margin-bottom:20px;
+    font-size:28px;
+}
+
+.box p{
+    line-height:2;
+    color:#666;
+}
+
+/* ===== Cars ===== */
+
+.cars-section{
+    padding-bottom:80px;
+}
+
+.cars-section h2{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:42px;
+    color:#05152c;
+}
+
+.cars-grid{
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    position:relative;
+}
+
+.card:hover{
+    transform:translateY(-12px) scale(1.03);
+    box-shadow:0 25px 45px rgba(0,0,0,.20);
+}
+
+.card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:100%;
+    height:4px;
+    background:silver;
+    transition:.5s;
+}
+
+.card:hover::before{
+    left:0;
+}
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    transition:1s;
+}
+
+.card:hover img{
+    transform:scale(1.12);
+}
+.card h3{
+    padding:20px 20px 10px;
+    color:#05152c;
+    font-size:24px;
+}
+
+.card p{
+    padding:0 20px;
+    color:#666;
+    line-height:1.8;
+}
+
+.card span{
+    display:block;
+    padding:20px;
+    color:#05152c;
+    font-weight:bold;
+    font-size:24px;
+}
+
+/* ===== Footer ===== */
+
+footer{
+    background:#05152c;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+footer h3{
+    margin-bottom:25px;
+    font-size:30px;
+}
+
+.social{
+    margin-bottom:25px;
+}
+
+.social a{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    background:rgba(255,255,255,.1);
+    color:white;
+    margin:0 10px;
+}
+
+.social a:hover{
+    transform:translateY(-8px) rotate(360deg);
+    background:silver;
+    color:#05152c;
+}
+
+.social a:hover{
+    color:silver;
+}
+
+footer p{
+    color:#ccc;
+}
+
+/* ===== Mobile ===== */
+
+@media(max-width:992px){
+
+    .hero-content h1{
+        font-size:42px;
+    }
+
+    .hero-content p{
+        font-size:19px;
+    }
+}
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:20px;
+        text-align:center;
+    }
+
+    .hero-content{
+        padding-top:120px;
+    }
+
+    .hero-content h1{
+        font-size:34px;
+    }
+
+    .hero-content p{
+        font-size:17px;
+    }
+
+    .btn{
+        display:block;
+        margin:15px auto;
+        width:220px;
+    }
+
+    .cars-section h2{
+        font-size:32px;
+    }
+
+    .card img{
+        height:200px;
+    }
+}
+
+@media(max-width:500px){
+
+    .hero-content h1{
+        font-size:28px;
+    }
+
+    .logo{
+        font-size:24px;
+    }
+    .logo i{
+        font-size:28px;
+    }
+
+    .box{
+        padding:25px;
+    }
+
+    .card h3{
+        font-size:22px;
+    }
+
+    .card span{
+        font-size:20px;
+    }
+}
+@keyframes bgZoom{
+    from{
+        background-size:100%;
+    }
+    to{
+        background-size:110%;
+    }
+}.hero-content{
+    animation:fadeUp 1s ease;
+}
+
+.info{
+    animation:fadeUp 1.3s ease;
+}
+
+.cars-section{
+    animation:fadeUp 1.6s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
